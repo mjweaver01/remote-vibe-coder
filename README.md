@@ -15,10 +15,10 @@ A tiny local web server that wraps the `claude` CLI in a PTY and renders it in y
 Requires Node 25+ and the `claude` CLI on your PATH.
 
 ```bash
-npx rvc --root ~/Websites
+npx remote-vibe-coder --root ~/Websites
 ```
 
-> `rvc` is shorthand for `remote-vibe-coder` — both commands work.
+> After `npm i -g remote-vibe-coder`, `rvc` works as shorthand for `remote-vibe-coder`.
 
 Open the printed URL. Binds to `127.0.0.1` by default.
 
@@ -27,13 +27,13 @@ Open the printed URL. Binds to `127.0.0.1` by default.
 On your LAN:
 
 ```bash
-npx rvc --root ~/Websites --host 0.0.0.0
+npx remote-vibe-coder --root ~/Websites --host 0.0.0.0
 ```
 
 Over the internet, via an anonymous HTTPS tunnel (powered by [ducky.wtf](https://www.ducky.wtf)):
 
 ```bash
-npx rvc --root ~/Websites --https
+npx remote-vibe-coder --root ~/Websites --https
 # --ducky is an alias for --https
 ```
 
