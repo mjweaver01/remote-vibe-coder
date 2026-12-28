@@ -65,7 +65,7 @@ export function BrowserPage() {
     <main className="page page-browser">
       <Topbar
         leading={<AudioWaveform size={28} color="var(--accent)" aria-hidden="true" />}
-        title="remote-vibe-coder"
+        title="Remote Vibe Coder"
         subtitle={data ? data.cwdLabel : (path ?? "")}
         trailing={<HeaderActions />}
       />
