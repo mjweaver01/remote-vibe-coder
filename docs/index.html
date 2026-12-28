@@ -28,7 +28,7 @@
     <header class="topbar">
       <a class="brand" href="#">
         <img src="favicon.svg" alt="" width="28" height="28" />
-        <span>remote-vibe-coder</span>
+        <span>remote vibe coder</span>
       </a>
       <nav class="nav">
         <a href="#features">Features</a>
@@ -277,10 +277,10 @@
                 <path d="M2 12h4l3-7 6 14 3-7h4" />
               </svg>
             </div>
-            <h3>Built-in ngrok tunnel</h3>
+            <h3>Built-in HTTPS tunnel</h3>
             <p>
-              Add <code>--ngrok</code> and you get a public HTTPS URL with a one-shot token — no
-              separate install, no reverse proxy, no port forwarding.
+              Add <code>--https</code> and you get a public HTTPS URL with a one-shot token — no
+              signup, no separate install, no reverse proxy, no port forwarding.
             </p>
           </div>
 
@@ -319,12 +319,13 @@ rvc --root ~/Websites</code></pre>
           phone on the same Wi-Fi.
         </p>
 
-        <h3>Over the internet (built-in ngrok HTTPS tunnel)</h3>
-        <pre class="block" data-copy><code>rvc --root ~/Websites --ngrok</code></pre>
+        <h3>Over the internet (built-in HTTPS tunnel)</h3>
+        <pre class="block" data-copy><code>rvc --root ~/Websites --https</code></pre>
         <p class="micro">
-          ngrok is bundled — no separate install. Just bring an authtoken from
-          <a href="https://dashboard.ngrok.com" target="_blank" rel="noopener">ngrok</a>. The URL
-          carries a one-shot token stored in <code>sessionStorage</code>.
+          The tunnel runs through
+          <a href="https://www.ducky.wtf" target="_blank" rel="noopener">ducky.wtf</a> and is
+          bundled — no signup, no authtoken, no separate install. The URL carries a one-shot token
+          that your browser stores after the first load.
         </p>
 
         <h3>From source</h3>
@@ -340,7 +341,7 @@ node dist/cli.js --root ~/Websites</code></pre>
         <p>
           The token is shown only on the TTY where the server starts. Anyone with it can run
           <code>claude</code> as you — treat it like an SSH key. For WAN access, use
-          <code>--ngrok</code>, Tailscale, or an SSH tunnel.
+          <code>--https</code>, Tailscale, or an SSH tunnel.
         </p>
       </section>
     </main>
